@@ -8,9 +8,9 @@ This tab is intended to support interpretation of population-level exposure and 
 ---
 ## 1) Study context (MATAEA)
 A short description panel summarizes the study design and scope. This section provides essential context for interpreting the seroprevalence outputs.
-* The study protocol paper is available here: 
+* The study protocol paper is available here 👇
 > Teiti I, Aubry M, Fernandes-Pellerin S, et al. Unravelling the determinants of human health in French Polynesia: the MATAEA project. Front Epidemiol. 2023;3:1201038. [Article](https://www.frontiersin.org/journals/epidemiology/articles/10.3389/fepid.2023.1201038/full)
-* Other peer-reviewed articles related to this study are available : 
+* Other peer-reviewed articles related to this study are available 👇 
 >Paries M, Teiti I, Aubry M, et al. Prevalence and associated factors of obesity, hypertension, and diabetes in French Polynesia: results from a nationwide cross-sectional study. The Lancet Regional Health - Western Pacific. 2025;64:101746. [Article](https://doi.org/10.1016/j.lanwpc.2025.101746)
 ---
 
