@@ -1,5 +1,3 @@
-# Seroprevalence studies results tab
-
 ## Overview
 The **Seroprevalence data** tab provides interactive summaries of arbovirus serological findings from the **MATAEA cross-sectional study** (French Polynesia). Users can select an arbovirus of interest (e.g., dengue serotypes, CHIKV, ZIKV) and explore seroprevalence estimates overall and stratified by key demographic and geographic variables.
 
