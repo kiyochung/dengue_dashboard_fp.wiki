@@ -8,10 +8,10 @@ _**Model parameters**_
 
 Use the controls on the left to run a “sandbox” SEIR simulation:
 
-- **Initial proportion immune (human):** sets the starting immune fraction (0–1).
-- **Estimated R₀:** sets transmission intensity in the simulated scenario.
-- **Number of infectious humans:** initial seeding in humans.
-- **Number of infectious vectors:** initial seeding in vectors.
+- Initial proportion immune (human): sets the starting immune fraction (0–1).
+- Estimated R₀: sets transmission intensity in the simulated scenario.
+- Number of infectious humans: initial seeding in humans.
+- Number of infectious vectors: initial seeding in vectors.
 
 _**Output**_
 
@@ -26,7 +26,7 @@ _**Goal**_
 Upload your own surveillance data to:
 
 - visualize the epidemic curve,
-- compute/visualize **relative R₀**,
+- compute/visualize relative R₀,
 - run short-term forecasting.
 
 _**Accepted formats and size limits**_
