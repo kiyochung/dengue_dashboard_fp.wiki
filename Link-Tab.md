@@ -1,5 +1,3 @@
-# Links tab
-
 ## Overview
 The tab provides quick access to external resources relevant to dengue and arbovirus surveillance in the Pacific region, including regional situational awareness tools, genomic epidemiology platforms, reference guidance documents, and this dashboard’s documentation.
 
