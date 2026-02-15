@@ -67,5 +67,3 @@ The tab is designed to be configurable during exploration:
 -Confirmed cases are laboratory-confirmed by RT-PCR and/or NS1 antigen testing.
 -Suspected cases correspond to cases identified via IgM serology testing
 -Severe cases are defined as dengue cases resulting in hospitalization.
-
----
