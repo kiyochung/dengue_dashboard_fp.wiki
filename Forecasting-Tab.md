@@ -1,5 +1,3 @@
-## Forcasting tab
-
 **This tab has two complementary components:**
 
 **1- Interactive SEIR simulation** — a simple, parameter-driven SEIR model to explore *plausible* epidemic trajectories under user-defined assumptions.
