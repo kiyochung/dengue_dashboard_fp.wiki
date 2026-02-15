@@ -32,7 +32,3 @@ Results are organized into collapsible boxes:
 
 - **Seroprevalence by archipelago/subdivisions**
   - Displays geographic variation in seroprevalence.
----
-
-## 3) Interpretation notes
-- Seroprevalence estimates reflect past exposure.
