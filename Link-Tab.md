@@ -8,6 +8,7 @@ All links are intended to open the corresponding external resource for further e
 ## Available resources
 
 ### 1) Pacific Health Dashboard (Pacific Community)
+
 Provides an interactive regional map of epidemic alerts in the Pacific, developed by the Pacific Community (SPC).  
 Use this resource for situational awareness and regional context beyond French Polynesia.
 ---
