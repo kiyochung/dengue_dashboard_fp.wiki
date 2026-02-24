@@ -19,11 +19,11 @@ A short description panel summarizes the study design and scope. This section pr
 >Chung K, Aubry M, Teiti I, et al. [Article] ()
 
 * Video ressources related to this study are available 👇
->Etude MATAEA : cartographie de l'état de santé de la population de la Polynésie française [Video](https://www.youtube.com/watch?v=LsWQr01Bs-k)
+>Etude MATAEA : cartographie de l'état de santé de la population de la Polynésie française [Here](https://www.youtube.com/watch?v=LsWQr01Bs-k)
 
->Conférence Mataea - Mode de vie, épidémies et histoire génétique - Pr. Lluis Quintana-Murci [Video](https://www.youtube.com/watch?v=49zfOfOqyKY)
+>Conférence Mataea - Mode de vie, épidémies et histoire génétique - Pr. Lluis Quintana-Murci [Here](https://www.youtube.com/watch?v=49zfOfOqyKY)
 
->Conférence Mataea - Mode de vie, épidémies et histoire génétique - Dr. Van-Mai CAO-LORMEAU [Video](https://www.youtube.com/watch?v=YQisEYbv1_A)
+>Conférence Mataea - Mode de vie, épidémies et histoire génétique - Dr. Van-Mai CAO-LORMEAU [Here](https://www.youtube.com/watch?v=YQisEYbv1_A)
 ---
 
 ## 2) Select an arbovirus
