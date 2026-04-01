@@ -1,5 +1,5 @@
 ## Overview
-The **Seroprevalence data** tab provides interactive summaries of arbovirus serological findings from the **MATAEA cross-sectional study** (French Polynesia). Users can select an arbovirus of interest (e.g., dengue serotypes, CHIKV, ZIKV) and explore seroprevalence estimates overall and stratified by key demographic and geographic variables.
+The **Seroprevalence** tab provides interactive summaries of arbovirus serological findings from the **MATAEA** cross-sectional study (French Polynesia). Users can select an arbovirus of interest (e.g., dengue serotypes, CHIKV, ZIKV) and explore seroprevalence estimates overall and stratified by key demographic and geographic variables.
 
 This tab is intended to support interpretation of population-level exposure and immunity patterns and to complement routine surveillance indicators.
 
@@ -16,14 +16,14 @@ A short description panel summarizes the study design and scope. This section pr
 
 >Paries M, Teiti I, Aubry M, et al. _**Prevalence and associated factors of obesity, hypertension, and diabetes in French Polynesia: results from a nationwide cross-sectional study**_. The Lancet Regional Health - Western Pacific. 2025;64:101746. [Article](https://doi.org/10.1016/j.lanwpc.2025.101746)
 
->Chung K, Aubry M, Teiti I, et al. [Article] ()
+>Chung K, Aubry M, Teiti I, et al. _**Social Mixing Patterns and Chikungunya Reemergence Risk in French Polynesia**_. JAMA Network Open. 2026;9(3):e262270-e262270. [Article](https://doi.org/10.1001/jamanetworkopen.2026.2270)
 
 * Video ressources related to this study are available 👇
->Etude MATAEA : cartographie de l'état de santé de la population de la Polynésie française [Here](https://www.youtube.com/watch?v=LsWQr01Bs-k)
+>MATAEA Study: Mapping the health status of the population of French Polynesia (in French) -> [Here](https://www.youtube.com/watch?v=LsWQr01Bs-k)
 
->Conférence Mataea - Mode de vie, épidémies et histoire génétique - Pr. Lluis Quintana-Murci [Here](https://www.youtube.com/watch?v=49zfOfOqyKY)
+>Mataea Conference – Lifestyle, epidemics and genetic history by Pr. Lluis Quintana-Murci (in French) -> [Here](https://www.youtube.com/watch?v=49zfOfOqyKY)
 
->Conférence Mataea - Mode de vie, épidémies et histoire génétique - Dr. Van-Mai CAO-LORMEAU [Here](https://www.youtube.com/watch?v=YQisEYbv1_A)
+>Mataea Conference – Lifestyle, epidemics and genetic history by Dr. Van-Mai CAO-LORMEAU (in French) -> [Here](https://www.youtube.com/watch?v=YQisEYbv1_A)
 ---
 
 ## 2) Select an arbovirus
