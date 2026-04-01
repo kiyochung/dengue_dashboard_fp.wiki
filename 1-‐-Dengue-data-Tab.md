@@ -1,5 +1,5 @@
 ## Overview
-The **Surveillance data** tab provides an interactive view of dengue surveillance data for **French Polynesia**, including yearly summaries, epidemic curves, serotypes percentages or spatial distribution. Visual elements are interactive (hover, zoom), and most panels can be collapsed.
+The **Surveillance** tab provides an interactive view of dengue surveillance data for **French Polynesia**, including yearly summaries, epidemic curves, serotypes percentages or spatial distribution. Visual elements are interactive (hover, zoom), and most panels can be collapsed.
 
 Data are available for **2013 to 2025**, with the ability to display **one selected year** at a time.
 
