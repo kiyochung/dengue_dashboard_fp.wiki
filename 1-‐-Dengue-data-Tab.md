@@ -1,8 +1,13 @@
 ## Overview
-The **Surveillance** tab provides an interactive view of dengue surveillance data for **French Polynesia**, including yearly summaries, epidemic curves, serotypes percentages or spatial distribution. Visual elements are interactive (hover, zoom), and most panels can be collapsed.
+The **Surveillance** tab provides an interactive view of dengue surveillance data for **French Polynesia** provided by the Bureau de veille sanitaire (BVSO) of the Agence de régulation de l’action sanitaire et sociale (ARASS), including yearly summaries, epidemic curves, serotypes percentages or spatial distribution. Visual elements are interactive (hover, zoom), most panels can be collapsed and most graph boxes are draggable. Grab the title bar and drop where you want.
 
 Data are available for **2013 to 2025**, with the ability to display **one selected year** at a time.
-
+The five summary boxes show:
+   - Total cases for the year
+   - Confirmed cases (RT-PCR or NS1)
+   - Suspected cases
+   - Hospitalizations
+   - Deaths
 ---
 
 ## How to use this tab
