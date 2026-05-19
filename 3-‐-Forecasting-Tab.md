@@ -42,7 +42,7 @@ Upload your surveillance dataset (CSV / CSV2 / XLS / XLSX) to:
 | `.csv` | Comma-separated |
 | `.csv` (CSV2) | Semicolon-separated |
 | `.xlsx` | Excel (modern) |
-| `.xls` | Excel (legacy) |
+| `.xls` | Excel (past) |
 
 Maximum file size: **5 MB**.
 
@@ -65,11 +65,11 @@ If you upload a CSV/CSV2, select the correct separator so columns are parsed cor
 
 ### Model parameters
 
-| Parameter | Description | Typical range |
+| Parameter | Description | Values/range |
 |-----------|-------------|---------------|
-| **Population size** | Total population of the area covered by the surveillance data (e.g. 279 000 for FP)|
-| **Reporting proportion** | Estimated fraction of true cases that get reported (0.05–0.30)|
-| **Number of weeks to forecast** | Forecast horizon (min: 2 weeks, max: 10 weeks) |
+| **Population size** | Total population of the area covered by the surveillance data |e.g. 279 500 (2024) for French Polynesia|
+| **Reporting proportion** | Estimated fraction of true cases that get reported |0.05–0.30|
+| **Number of weeks to forecast** | Forecast horizon | min: 2 weeks, max: 10 weeks |
 | **Forecast initialization date** | Last observed week to use for fitting (Mondays only) | Defaults to most recent week in uploaded data |
 ---
 
