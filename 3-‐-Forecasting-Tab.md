@@ -7,7 +7,7 @@ This tab has two complementary components:
 
 ---
 
-## 1. Interactive scenario simulator *(top of the tab — green box)*
+## 1. Interactive scenario simulator *(top portion of the tab — green box, collapsed by default)*
 
 A simple SEIR-vector model to explore plausible epidemic trajectories under user-defined assumptions. The output is a projected curve of infected and cumulative human cases over a year.
 
