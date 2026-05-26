@@ -3,7 +3,7 @@
 The dashboard is access-controlled. You will see a login screen on first access.
 
 - **Login**: your assigned username and password
-- **Forgot login**: contact the dashboard administrator
+- **Forgot login**? contact the dashboard [administrator ](<kchung@ilm.pf>)
 
 The Dashboard **Homepage** provides background information and a timeline of dengue outbreaks in French Polynesia.
 You will also find our contact details there.
