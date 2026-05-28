@@ -1,13 +1,13 @@
 # **Models**
 
-This tab has two complementary components:
+This section has two complementary components:
 
 1. an **interactive scenario simulator** for exploring plausible epidemic trajectories under user-defined assumptions
 2. a **data upload and short-term forecasting** module that generates climate-informed forecasts from your own surveillance data
 
 ---
 
-## 1. Interactive scenario simulator *(top portion of the tab — green box, collapsed by default)*
+## 1. Interactive scenario simulator *(top portion of the section — green box, collapsed by default)*
 
 A simple SEIR-vector model to explore plausible epidemic trajectories under user-defined assumptions. The output is a projected curve of infected and cumulative human cases over a year.
 
@@ -27,7 +27,7 @@ The model output panel displays the simulated trajectories (infections over time
 > **Use case:** education and exploration, not operational forecasting. 
 ---
 
-## 2. Data upload and short-term forecasting *(bottom of the tab — blue box)*
+## 2. Data upload and short-term forecasting *(bottom of the section — blue box)*
 
 Upload your surveillance dataset (CSV / CSV2 / XLS / XLSX) to:
 
@@ -75,9 +75,9 @@ If you upload a CSV/CSV2, select the correct separator so columns are parsed cor
 
 ## Uploaded file data and simulations panel
 
-This panel contains three sub-tabs:
+This panel contains three tabs:
 
-### (a) Data Table
+### (a) Data Table tab
 
 Displays the uploaded dataset as a table. Check that:
 
@@ -85,16 +85,16 @@ Displays the uploaded dataset as a table. Check that:
 - date formats look correct (dates are displayed as YYYY-MM-DD regardless of upload format)
 - numeric fields are correctly parsed
 
-### (b) Cases by Week and Relative R₀
+### (b) Cases by Week and Relative R₀ tab
 
 Two stacked time series:
 
 - **Top:** the epidemic curve (reported cases over time)
 - **Bottom:** the relative R₀ over time, computed from temperature via `climateR0::temperature_r0()` using the Aedes aegypti–DENV temperature response curve
 
-### (c) Simulation Output
+### (c) Simulation Output tab
 
-Runs short-term forecasts using the **climateR0** R package.
+Select this tab and set the parameters on the left, then click on the "Run forecast" button to see the results of short-term forecasts which uses the **climateR0** R package.
 
 Output is a forecast plot showing:
 
