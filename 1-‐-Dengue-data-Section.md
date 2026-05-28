@@ -1,5 +1,5 @@
 ## Overview
-The **Surveillance** tab provides an interactive view of dengue surveillance data for **French Polynesia** provided by the Bureau de veille sanitaire (BVSO) of the Agence de régulation de l’action sanitaire et sociale (ARASS), including yearly summaries, epidemic curves, serotypes percentages or spatial distribution. Visual elements are interactive (hover, zoom), most panels can be collapsed and most graph boxes are draggable. Grab the title bar and drop where you want.
+The **Surveillance** section provides an interactive view of dengue surveillance data for **French Polynesia** provided by the Bureau de veille sanitaire (BVSO) of the Agence de régulation de l’action sanitaire et sociale (ARASS), including yearly summaries, epidemic curves, serotypes percentages or spatial distribution. Visual elements are interactive (hover, zoom), most panels can be collapsed and most graph boxes are draggable. Grab the title bar and drop where you want.
 
 Data are available for **2013 to 2025**, with the ability to display **one selected year** at a time.
 The five summary boxes show:
@@ -10,7 +10,7 @@ The five summary boxes show:
    - Deaths
 ---
 
-## How to use this tab
+## How to use this section
 
 ### Select a year
 Use the **“Select a year”** dropdown at the top of the page to display surveillance outputs for a specific calendar year.
@@ -19,7 +19,7 @@ Use the **“Select a year”** dropdown at the top of the page to display surve
 - Changing the year updates all summary values, graphs, and the map.
 
 ### Key indicators (value boxes)
-At the top of the tab, a set of value boxes summarizes the selected year:
+At the top of the section, a set of value boxes summarizes the selected year:
 
 - Total cases
 - Confirmed cases
@@ -28,7 +28,7 @@ At the top of the tab, a set of value boxes summarizes the selected year:
 - Deaths
 
 ### Interactive graphs
-The tab includes multiple interactive charts (e.g. weekly and monthly time series, serotype breakdowns). Typical plots include:
+The section includes multiple interactive charts (e.g. weekly and monthly time series, serotype breakdowns). Typical plots include:
 
 - Confirmed dengue cases by serotype and week
 - Cases by month (confirmed vs suspected).
@@ -50,7 +50,7 @@ Click the gear icon to change the archipelago focus (e.g., to switch between isl
 - Changing the focus updates the map view accordingly.
 
 ### Layout customization
-The tab is designed to be configurable during exploration:
+The section is designed to be configurable during exploration:
 
 - Boxes are collapsible (use the collapse icon on each panel).
 - Boxes may be rearranged (drag-and-drop) to match your preferred view.
