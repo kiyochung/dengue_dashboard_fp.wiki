@@ -1,5 +1,5 @@
 ## Overview
-The tab provides quick access to external resources relevant to dengue and arbovirus surveillance in the Pacific region, including regional situational awareness tools, genomic epidemiology platforms, reference guidance documents, and this dashboard’s documentation.
+The section provides quick access to external resources relevant to dengue and arbovirus surveillance in the Pacific region, including regional situational awareness tools, genomic epidemiology platforms, reference guidance documents, and this dashboard’s documentation.
 
 All links are intended to open the corresponding external resource for further exploration.
 
@@ -24,6 +24,6 @@ Reference guidance from the Pacific Community Outbreak Manual (2016 edition).
 - Use case: operational reference during preparedness and response activities
 
 ### 4) Documentation (GitHub Wiki)
-Direct access to the dashboard’s GitHub Wiki pages, which provide detailed instructions for each tab and feature.
+Direct access to the dashboard’s GitHub Wiki pages, which provide detailed instructions for each section and feature.
 
-- What you’ll find: user guides, tab-specific documentation, and interpretation notes  
+- What you’ll find: user guides, section-specific documentation, and notes  
