@@ -31,7 +31,7 @@ At the top of the section, a set of value boxes summarizes the selected year:
 The section includes multiple interactive charts (e.g. weekly and monthly time series, serotype breakdowns). Typical plots include:
 
 - Confirmed dengue cases by serotype and week
-- Cases by month (confirmed vs suspected).
+- Cases by date (confirmed vs suspected).
 - Serotype distribution
 
 ### Interactivity features
