@@ -1,4 +1,4 @@
-### Welcome to the French Polynesia Dengue and Arboviruses Dashboard wiki!
+### Welcome to French Polynesia's Dengue Dashboard wiki!
 
 The dashboard is access-controlled. You will see a login screen on first access.
 
